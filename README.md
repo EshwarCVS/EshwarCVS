@@ -11,8 +11,6 @@
 [![Gmail](https://img.shields.io/badge/Gmail-thedlaeshwar%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](https://linkedin.com/in/eshwarchandravidhyasagar)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-eshwar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/eshwarchandravidhyasagar)
 [![GitHub followers](https://img.shields.io/github/followers/EshwarCVS?label=follow&style=social)](https://github.com/EshwarCVS)
-[![DevDine](https://img.shields.io/badge/Substack-FF6719?logo=substack&logoColor=fff)](https://devdine.substack.com/s/system-design)
-[![Portfolio](https://img.shields.io/badge/GitHub%20Pages-121013?logo=github&logoColor=white)](https://eshwarcvs.github.io/)
 
 ![Profile views](https://komarev.com/ghpvc/?username=EshwarCVS&label=Profile+views&color=3949AB&style=flat-square)
 
@@ -135,4 +133,4 @@ Hiring managers and job seekers — reach out on [LinkedIn](https://linkedin.com
 
 ---
 
-<sub>Auto-updated Dec 02, 2026 01:27 UTC</sub>
+<sub>Auto-updated Dec 03, 2026 06:27 UTC</sub>
