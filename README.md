@@ -126,4 +126,4 @@ Hiring managers and job seekers — reach out on [LinkedIn](https://linkedin.com
 
 ---
 
-<sub>Auto-updated Dec 06, 2026 15:20 UTC</sub>
+<sub>Auto-updated Dec 07, 2026 18:40 UTC</sub>
