@@ -1,5 +1,5 @@
 {
-  "scored_at": "2026-12-09T20:06:12.710998+00:00",
+  "scored_at": "2026-12-17T12:31:42.898678+00:00",
   "rubric_version": 1,
   "criteria": [
     {
@@ -45,8 +45,8 @@
       "priority": 2
     },
     {
-      "full_name": "EshwarCVS/save-gcp-local",
-      "score": 70.5,
+      "full_name": "FasterApiWeb/panelist",
+      "score": 78.0,
       "priority": 3
     }
   ],
@@ -59,7 +59,30 @@
       "description": "Open-source tech job board \u2014 internships, new grad & experienced roles. Aggregates SimplifyJobs, jobright-ai, community & curator submissions. Updated daily.",
       "language": "Python",
       "stars": 0,
-      "pushed_at": "2026-12-08T21:14:43Z",
+      "pushed_at": "2026-12-16T19:22:06Z",
+      "total": 78.0,
+      "breakdown": {
+        "ownership": 20.0,
+        "impact": 8.0,
+        "relevance": 20.0,
+        "recency": 10.0,
+        "story": 20.0,
+        "manual_boost": 0.0
+      },
+      "notes": [
+        "last push 0d ago",
+        "recency damped (no boost/stars)"
+      ]
+    },
+    {
+      "full_name": "FasterApiWeb/panelist",
+      "name": "panelist",
+      "org": "FasterApiWeb",
+      "url": "https://github.com/FasterApiWeb/panelist",
+      "description": "The judging platform for hackathons, conferences, and competitions",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushed_at": "2026-12-17T09:07:04Z",
       "total": 78.0,
       "breakdown": {
         "ownership": 20.0,
@@ -93,7 +116,7 @@
         "manual_boost": 0.0
       },
       "notes": [
-        "last push 148d ago",
+        "last push 155d ago",
         "recency damped (no boost/stars)"
       ]
     },
@@ -116,7 +139,7 @@
         "manual_boost": 0.0
       },
       "notes": [
-        "last push 224d ago"
+        "last push 232d ago"
       ]
     },
     {
@@ -138,7 +161,7 @@
         "manual_boost": 0.0
       },
       "notes": [
-        "last push 792d ago",
+        "last push 800d ago",
         "recency damped (no boost/stars)"
       ]
     },
@@ -161,7 +184,7 @@
         "manual_boost": 0.0
       },
       "notes": [
-        "last push 2058d ago",
+        "last push 2066d ago",
         "recency damped (no boost/stars)"
       ]
     },
@@ -184,7 +207,7 @@
         "manual_boost": 0.0
       },
       "notes": [
-        "last push 3181d ago",
+        "last push 3189d ago",
         "recency damped (no boost/stars)"
       ]
     },
@@ -207,7 +230,7 @@
         "manual_boost": 0.0
       },
       "notes": [
-        "last push 151d ago"
+        "last push 158d ago"
       ]
     },
     {
@@ -229,7 +252,7 @@
         "manual_boost": 0.0
       },
       "notes": [
-        "last push 151d ago"
+        "last push 159d ago"
       ]
     },
     {
@@ -251,7 +274,7 @@
         "manual_boost": 0.0
       },
       "notes": [
-        "last push 2059d ago",
+        "last push 2066d ago",
         "recency damped (no boost/stars)"
       ]
     },
@@ -274,7 +297,7 @@
         "manual_boost": 0.0
       },
       "notes": [
-        "last push 1978d ago",
+        "last push 1986d ago",
         "recency damped (no boost/stars)"
       ]
     },
@@ -297,7 +320,7 @@
         "manual_boost": 0.0
       },
       "notes": [
-        "last push 656d ago",
+        "last push 664d ago",
         "recency damped (no boost/stars)"
       ]
     },
@@ -320,7 +343,7 @@
         "manual_boost": 0.0
       },
       "notes": [
-        "last push 149d ago",
+        "last push 157d ago",
         "recency damped (no boost/stars)"
       ]
     },
@@ -343,7 +366,7 @@
         "manual_boost": 0.0
       },
       "notes": [
-        "last push 227d ago"
+        "last push 235d ago"
       ]
     },
     {
@@ -354,7 +377,7 @@
       "description": "SGLang is a high-performance serving framework for large language models and multimodal models.",
       "language": "Python",
       "stars": 1,
-      "pushed_at": "2026-12-07T07:09:05Z",
+      "pushed_at": "2026-12-14T13:13:29Z",
       "total": 52.0,
       "breakdown": {
         "ownership": 5.0,
@@ -368,29 +391,6 @@
       "notes": [
         "fork \u2014 lower ownership score",
         "last push 2d ago"
-      ]
-    },
-    {
-      "full_name": "EshwarCVS/web-programming",
-      "name": "web-programming",
-      "org": "EshwarCVS",
-      "url": "https://github.com/EshwarCVS/web-programming",
-      "description": "Lab programs for WPS",
-      "language": "HTML",
-      "stars": 0,
-      "pushed_at": "2018-05-01T09:14:52Z",
-      "total": 50.5,
-      "breakdown": {
-        "ownership": 20.0,
-        "impact": 8.0,
-        "relevance": 12.0,
-        "recency": 0.5,
-        "story": 10.0,
-        "manual_boost": 0.0
-      },
-      "notes": [
-        "last push 3144d ago",
-        "recency damped (no boost/stars)"
       ]
     }
   ]
