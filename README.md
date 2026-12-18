@@ -95,7 +95,8 @@ The judging platform for hackathons, conferences, and competitions
 
 ## ⚡ Recent Activity
 
-- [panelist](https://github.com/FasterApiWeb/panelist)
+- [varlock](https://github.com/dmno-dev/varlock)
+- [ECC](https://github.com/affaan-m/ECC)
 
 
 ---
@@ -133,4 +134,4 @@ Hiring managers and job seekers — reach out on [LinkedIn](https://linkedin.com
 
 ---
 
-<sub>Auto-updated Dec 17, 2026 12:31 UTC</sub>
+<sub>Auto-updated Dec 18, 2026 12:06 UTC</sub>
