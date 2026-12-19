@@ -118,6 +118,7 @@ Hiring managers and job seekers — reach out on [LinkedIn](https://linkedin.com
 
 - **Learn what I learn:** [vigilant-lamp](https://github.com/EshwarCVS/vigilant-lamp) — Technical learning journal — notes and experiments from what I'm studying.
 - [Your AI Coder Writes Fast. It Also Writes API Keys Into Source Files.](https://devdine.substack.com/p/your-ai-coder-writes-fast-it-also) · Jul 2026
+- [Varlock: a typed .env schema that keeps secrets from AI agents](https://devdine.substack.com/p/varlock-env-schema-ai-agents) · Dec 17, 2026
 
 
 ---
@@ -134,4 +135,4 @@ Hiring managers and job seekers — reach out on [LinkedIn](https://linkedin.com
 
 ---
 
-<sub>Auto-updated Dec 18, 2026 12:06 UTC</sub>
+<sub>Auto-updated Dec 19, 2026 11:36 UTC</sub>
