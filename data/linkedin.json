@@ -176,8 +176,8 @@
       "description": "your AI writes fast. leash-secrets makes sure it doesn't run away with your secrets. 71 patterns, 20+ agents.",
       "language": "JavaScript",
       "highlight": "Maintained OSS \u2014 DevSecOps for AI coding agents (npm published)",
-      "score": 67.0,
-      "scored_at": "2026-12-17T12:31:42.899469+00:00"
+      "score": 70.5,
+      "scored_at": "2026-12-24T13:23:55.726815+00:00"
     },
     {
       "priority": 2,
@@ -188,18 +188,18 @@
       "language": "Python",
       "highlight": "Personal project \u2014 Open-source tech job board \u2014 internships, new grad & experienced roles. Aggregat...",
       "score": 78.0,
-      "scored_at": "2026-12-17T12:31:42.899476+00:00"
+      "scored_at": "2026-12-24T13:23:55.726823+00:00"
     },
     {
       "priority": 3,
-      "name": "panelist",
-      "org": "FasterApiWeb",
-      "url": "https://github.com/FasterApiWeb/panelist",
-      "description": "The judging platform for hackathons, conferences, and competitions",
-      "language": "TypeScript",
-      "highlight": "FasterApiWeb \u2014 The judging platform for hackathons, conferences, and competitions",
-      "score": 78.0,
-      "scored_at": "2026-12-17T12:31:42.899481+00:00"
+      "name": "save-gcp-local",
+      "org": "EshwarCVS",
+      "url": "https://github.com/EshwarCVS/save-gcp-local",
+      "description": "Run GCP Dataproc Spark jobs locally in Docker/Podman to save cloud cost \u2014 zero DAG edits.",
+      "language": "Python",
+      "highlight": "Personal project \u2014 Run GCP Dataproc Spark jobs locally in Docker/Podman to save cloud cost \u2014 zero D...",
+      "score": 70.5,
+      "scored_at": "2026-12-24T13:23:55.726826+00:00"
     }
   ],
   "learning_journal": {

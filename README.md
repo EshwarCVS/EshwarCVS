@@ -82,10 +82,10 @@ Open-source tech job board — internships, new grad & experienced roles. Aggreg
 <table>
 <tr>
 <td width="100%">
-<b><a href="https://github.com/FasterApiWeb/panelist">panelist</a></b> <img src="https://img.shields.io/badge/TypeScript-555555?style=flat-square" alt="TypeScript"/><br/>
-<sub>FasterApiWeb</sub><br/><br/>
-The judging platform for hackathons, conferences, and competitions
-<br/><br/><i>FasterApiWeb — The judging platform for hackathons, conferences, and competitions</i>
+<b><a href="https://github.com/EshwarCVS/save-gcp-local">save-gcp-local</a></b> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square" alt="Python"/><br/>
+<sub>EshwarCVS</sub><br/><br/>
+Run GCP Dataproc Spark jobs locally in Docker/Podman to save cloud cost — zero DAG edits.
+<br/><br/><i>Personal project — Run GCP Dataproc Spark jobs locally in Docker/Podman to save cloud cost — zero...</i>
 </td>
 </tr>
 </table>
@@ -134,4 +134,4 @@ Hiring managers and job seekers — reach out on [LinkedIn](https://linkedin.com
 
 ---
 
-<sub>Auto-updated Dec 23, 2026 13:13 UTC</sub>
+<sub>Auto-updated Dec 24, 2026 13:23 UTC</sub>
