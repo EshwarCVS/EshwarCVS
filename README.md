@@ -95,8 +95,7 @@ Run GCP Dataproc Spark jobs locally in Docker/Podman to save cloud cost — zero
 
 ## ⚡ Recent Activity
 
-- [varlock](https://github.com/dmno-dev/varlock)
-- [ECC](https://github.com/affaan-m/ECC)
+- [panelist](https://github.com/FasterApiWeb/panelist)
 
 
 ---
@@ -134,4 +133,4 @@ Hiring managers and job seekers — reach out on [LinkedIn](https://linkedin.com
 
 ---
 
-<sub>Auto-updated Dec 25, 2026 13:12 UTC</sub>
+<sub>Auto-updated Dec 26, 2026 12:33 UTC</sub>
